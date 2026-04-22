@@ -1,0 +1,7 @@
+﻿interface:
+  display_name: "Signal Editor"
+  short_description: "Finds the signal in rough material and turns it into polished, platform-ready copy."
+  default_prompt: "Use $signal-editor to turn my notes, drafts, or source material into polished blog, social, official, or podcast copy. Ask for the target platform, audience, tone, and desired output format, then deliver titles, structure, rewritten copy, and short-form variants in Japanese unless I request otherwise."
+
+policy:
+  allow_implicit_invocation: true
